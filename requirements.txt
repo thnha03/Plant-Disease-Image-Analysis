@@ -1,12 +1,12 @@
 
-streamlit
-pandas
-numpy
-matplotlib
-seaborn
-plotly
-scikit-learn
-opencv-python-headless
-scikit-image
-joblib
-Pillow
+streamlit==1.67.0
+pandas==3.0.6
+numpy==2.5.3
+matplotlib==3.11.2
+seaborn==0.13.2
+plotly==7.1.0
+scikit-learn==1.9.1
+opencv-python-headless==5.1.0.95
+scikit-image==0.26.0
+joblib==1.6.0
+Pillow==13.0.0
