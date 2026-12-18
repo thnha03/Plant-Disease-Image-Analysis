@@ -1,0 +1,8 @@
+Image_Name,Predicted_Category,Prediction_Probability_Percent
+test_leaf_3.jpg,Tomato__Tomato_YellowLeaf__Curl_Virus,90.5
+test_leaf.jpg,Tomato_Bacterial_spot,47.0
+test_leaf_2.jpg,Tomato_Early_blight,40.5
+test_leaf_3.jpg,Tomato__Tomato_YellowLeaf__Curl_Virus,90.5
+potato.jpg,Pepper__bell___Bacterial_spot,46.5
+potato3.jpg.jpg,Pepper__bell___Bacterial_spot,37.5
+test_leaf_2.jpg,Tomato_Early_blight,40.5

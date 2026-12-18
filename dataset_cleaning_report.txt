@@ -1,0 +1,51 @@
+# PLANT DISEASE IMAGE ANALYSIS
+## PHASE 2 – DATASET CLEANING REPORT
+
+### 1. Dataset Information
+- Dataset: PlantVillage
+- Original image count: 20,638
+- Original categories: 15
+
+### 2. Data Cleaning Operations
+
+**Empty Folder Check**
+- Empty category folders found: 0
+
+**Image Integrity Check**
+- Total images checked: 20,638
+- Corrupted images: 0
+
+**Duplicate Image Detection**
+- Unique image contents: 20,624
+- Duplicate image copies identified: 14
+- Duplicates across different categories: 0
+- Duplicate copies moved to backup.
+
+**Unsupported File Check**
+- Empty unsupported file identified: 1
+- File name: svn-r6Yb5c
+- File safely moved to backup.
+
+### 3. Final Dataset Verification
+- Remaining images: 20,624
+- Categories verified: 15 out of 15
+- Zero-byte image files: 0
+- Category image counts: All matched expected counts.
+
+### 4. Metadata Check
+- Separate metadata files found: 0
+- Folder names are used as category labels.
+
+### 5. Visual Inspection
+- One sample image inspected from each of the 15 categories.
+- All displayed samples contained plant leaves.
+- No obviously blank or unrelated samples were observed.
+
+### 6. Final Result
+The dataset cleaning process was completed successfully.
+
+Final dataset: 20,624 images across 15 categories.
+
+Duplicate and unsupported files were preserved in the backup folder. The original ZIP file was not modified.
+
+**Next Phase: Image Preprocessing**

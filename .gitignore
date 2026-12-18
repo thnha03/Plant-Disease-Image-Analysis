@@ -1,0 +1,21 @@
+# Original dataset and ZIP file
+Dataset/
+
+# Duplicate image backups
+outputs/duplicate_images_backup/
+
+# Original large model (214 MB)
+outputs/classification/models/random_forest_tuned.pkl
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+outputs/classification/models/random_forest.pkl

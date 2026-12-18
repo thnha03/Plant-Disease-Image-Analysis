@@ -1,0 +1,2 @@
+Model,Accuracy,Precision_Macro,Recall_Macro,F1_Macro
+Tuned Random Forest,0.7568484848484849,0.7236211843000524,0.7297881839243221,0.724583275157624
